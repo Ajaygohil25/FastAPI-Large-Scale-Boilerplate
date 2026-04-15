@@ -1,0 +1,29 @@
+# Database settings
+DATABASE_URL=<database url>
+DATABASE_USERNAME=<database username>
+DATABASE_PASSWORD=<database password>
+DATABASE_HOST=<database host>
+DATABASE_NAME=<database name>
+
+# Test database
+TEST_DATABASE_URL=<test database url>
+
+# Auth / security
+SIGN_IN_URL=<sign in url>
+HASH_KEY=<hash key>
+HASH_ALGO=<hash algorithm>
+ACCESS_TOKEN_EXPIRE_TIME=<access token expire time>
+REFRESH_TOKEN_EXPIRE_TIME=<refresh token expire time>
+RESET_TOKEN_EXPIRE_MINUTES=<reset token expire minutes>
+RESET_TOKEN_SECRET_KEY=<reset token secret key>
+FORGOT_PASSWORD_URL=<forgot password url>
+
+# Mail settings
+MAIL_USERNAME=<mail username>
+MAIL_PASSWORD=<mail password>
+MAIL_FROM=<mail from address>
+MAIL_PORT=<mail port>
+MAIL_SERVER=<mail server>
+
+# Redis
+REDIS_URL=<redis url, for local or docker>
